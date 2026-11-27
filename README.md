@@ -7,7 +7,7 @@
 - 📍 **Location:** <a href="https://www.google.com/maps/search/bogot%C3%A1/@4.6486259,-74.2478946,11z" target="_blank">Bogotá, Colombia</a> 🇨🇴  
 - 📧 **Email:** [wflorezs@ucentral.edu.co](mailto:wflorezs@ucentral.edu.co) 
 - 🎓 **Studies:** Industrial engineering ⚛️
-- 🏫 **University:** [Universidad Central](https://https://www.ucentral.edu.co/) 📚🇨🇴 
+- 🏫 **University:** [Universidad Central](https:www.ucentral.edu.co/) 
 
 
 
